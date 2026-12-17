@@ -258,7 +258,7 @@ endef
 # Debug targets only for latest stable and LTS stable
 #
 ifeq ($(ARCH),x86_64)
-$(eval $(call kernel,6.12.94,6.12.x,$(EXTRA),$(DEBUG)))
+$(eval $(call kernel,6.12.122,6.12.x,$(EXTRA),$(DEBUG)))
 $(eval $(call kernel,6.18.64,6.18.x,$(EXTRA),$(DEBUG)))
 $(eval $(call kernel,6.6.118,6.6.x,$(EXTRA),$(DEBUG)))
 $(eval $(call kernel,6.1.73,6.1.x,$(EXTRA),$(DEBUG)))
@@ -268,7 +268,7 @@ $(eval $(call kernel,5.4.172,5.4.x,$(EXTRA),$(DEBUG)))
 $(eval $(call kernel,5.11.4,5.11.x,-rt,))
 
 else ifeq ($(ARCH),$(filter $(ARCH),aarch64 arm64))
-$(eval $(call kernel,6.12.94,6.12.x,$(EXTRA),$(DEBUG)))
+$(eval $(call kernel,6.12.122,6.12.x,$(EXTRA),$(DEBUG)))
 $(eval $(call kernel,6.18.64,6.18.x,$(EXTRA),$(DEBUG)))
 $(eval $(call kernel,6.6.118,6.6.x,$(EXTRA),$(DEBUG)))
 $(eval $(call kernel,6.1.73,6.1.x,$(EXTRA),$(DEBUG)))
